@@ -1,0 +1,1054 @@
+{
+  "version": "1",
+  "totalVolumes": 40,
+  "volumes": [
+    {
+      "id": 1,
+      "code": "vol-01",
+      "orderLabel": {
+        "simp": "第1卷",
+        "trad": "第1卷"
+      },
+      "title": {
+        "simp": "俞伯牙摔琴谢知音",
+        "trad": "俞伯牙摔琴謝知音"
+      },
+      "category": "friendship",
+      "categoryLabel": {
+        "simp": "知音交谊",
+        "trad": "知音交誼"
+      },
+      "status": "ready",
+      "audioReady": true,
+      "recommendedAmbience": "guqin",
+      "estimatedMinutes": 28,
+      "charCount": 7013,
+      "segmentCount": 36,
+      "summary": {
+        "simp": "春秋晋国上大夫俞伯牙出使楚国，中秋夜于汉阳江口抚琴，偶遇樵夫锺子期。二人论琴心相印，结为兄弟并约来年重会。翌年伯牙践约而至，却闻子期积劳成疾而亡，遂于坟前鼓《悼子期》短歌，摔琴绝弦以谢知音。",
+        "trad": "春秋晉國上大夫俞伯牙出使楚國，中秋夜於漢陽江口撫琴，偶遇樵夫鍾子期。二人論琴心相印，結為兄弟並約來年重會。翌年伯牙踐約而至，卻聞子期積勞成疾而亡，遂於墳前鼓《悼子期》短歌，摔琴絕弦以謝知音。"
+      },
+      "leadCharacters": [
+        {
+          "simp": "俞伯牙",
+          "trad": "俞伯牙"
+        },
+        {
+          "simp": "锺子期",
+          "trad": "鍾子期"
+        },
+        {
+          "simp": "锺太公",
+          "trad": "鍾太公"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "vol-02",
+      "orderLabel": {
+        "simp": "第2卷",
+        "trad": "第2卷"
+      },
+      "title": {
+        "simp": "庄子休鼓盆成大道",
+        "trad": "莊子休鼓盆成大道"
+      },
+      "category": "daoist",
+      "categoryLabel": {
+        "simp": "释道度世",
+        "trad": "釋道度世"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 3,
+      "code": "vol-03",
+      "orderLabel": {
+        "simp": "第3卷",
+        "trad": "第3卷"
+      },
+      "title": {
+        "simp": "王安石三难苏学士",
+        "trad": "王安石三難蘇學士"
+      },
+      "category": "literati",
+      "categoryLabel": {
+        "simp": "文人风流",
+        "trad": "文人風流"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 4,
+      "code": "vol-04",
+      "orderLabel": {
+        "simp": "第4卷",
+        "trad": "第4卷"
+      },
+      "title": {
+        "simp": "拗相公饮恨半山堂",
+        "trad": "拗相公飲恨半山堂"
+      },
+      "category": "history",
+      "categoryLabel": {
+        "simp": "史事风云",
+        "trad": "史事風雲"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 5,
+      "code": "vol-05",
+      "orderLabel": {
+        "simp": "第5卷",
+        "trad": "第5卷"
+      },
+      "title": {
+        "simp": "吕大郎还金完骨肉",
+        "trad": "呂大郎還金完骨肉"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 6,
+      "code": "vol-06",
+      "orderLabel": {
+        "simp": "第6卷",
+        "trad": "第6卷"
+      },
+      "title": {
+        "simp": "俞仲举题诗遇上皇",
+        "trad": "俞仲舉題詩遇上皇"
+      },
+      "category": "literati",
+      "categoryLabel": {
+        "simp": "文人风流",
+        "trad": "文人風流"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 7,
+      "code": "vol-07",
+      "orderLabel": {
+        "simp": "第7卷",
+        "trad": "第7卷"
+      },
+      "title": {
+        "simp": "陈可常端阳仙化",
+        "trad": "陳可常端陽仙化"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 8,
+      "code": "vol-08",
+      "orderLabel": {
+        "simp": "第8卷",
+        "trad": "第8卷"
+      },
+      "title": {
+        "simp": "崔待诏生死冤家",
+        "trad": "崔待詔生死冤家"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 9,
+      "code": "vol-09",
+      "orderLabel": {
+        "simp": "第9卷",
+        "trad": "第9卷"
+      },
+      "title": {
+        "simp": "李谪仙醉草吓蛮书",
+        "trad": "李謫仙醉草嚇蠻書"
+      },
+      "category": "literati",
+      "categoryLabel": {
+        "simp": "文人风流",
+        "trad": "文人風流"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 10,
+      "code": "vol-10",
+      "orderLabel": {
+        "simp": "第10卷",
+        "trad": "第10卷"
+      },
+      "title": {
+        "simp": "钱舍人题诗燕子楼",
+        "trad": "錢舍人題詩燕子樓"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 11,
+      "code": "vol-11",
+      "orderLabel": {
+        "simp": "第11卷",
+        "trad": "第11卷"
+      },
+      "title": {
+        "simp": "苏知县罗衫再合",
+        "trad": "蘇知縣羅衫再合"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 12,
+      "code": "vol-12",
+      "orderLabel": {
+        "simp": "第12卷",
+        "trad": "第12卷"
+      },
+      "title": {
+        "simp": "范鳅儿双镜重圆",
+        "trad": "范鰍兒雙鏡重圓"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 13,
+      "code": "vol-13",
+      "orderLabel": {
+        "simp": "第13卷",
+        "trad": "第13卷"
+      },
+      "title": {
+        "simp": "三现身包龙图断冤",
+        "trad": "三現身包龍圖斷冤"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 14,
+      "code": "vol-14",
+      "orderLabel": {
+        "simp": "第14卷",
+        "trad": "第14卷"
+      },
+      "title": {
+        "simp": "一窟鬼癞道人除怪",
+        "trad": "一窟鬼癩道人除怪"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 15,
+      "code": "vol-15",
+      "orderLabel": {
+        "simp": "第15卷",
+        "trad": "第15卷"
+      },
+      "title": {
+        "simp": "金令史美婢酬秀童",
+        "trad": "金令史美婢酬秀童"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 16,
+      "code": "vol-16",
+      "orderLabel": {
+        "simp": "第16卷",
+        "trad": "第16卷"
+      },
+      "title": {
+        "simp": "小夫人金钱赠年少",
+        "trad": "小夫人金錢贈年少"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 17,
+      "code": "vol-17",
+      "orderLabel": {
+        "simp": "第17卷",
+        "trad": "第17卷"
+      },
+      "title": {
+        "simp": "钝秀才一朝交泰",
+        "trad": "鈍秀才一朝交泰"
+      },
+      "category": "literati",
+      "categoryLabel": {
+        "simp": "文人风流",
+        "trad": "文人風流"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 18,
+      "code": "vol-18",
+      "orderLabel": {
+        "simp": "第18卷",
+        "trad": "第18卷"
+      },
+      "title": {
+        "simp": "老门生三世报恩",
+        "trad": "老門生三世報恩"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 19,
+      "code": "vol-19",
+      "orderLabel": {
+        "simp": "第19卷",
+        "trad": "第19卷"
+      },
+      "title": {
+        "simp": "崔衙内白鹞招妖",
+        "trad": "崔衙內白鷂招妖"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 20,
+      "code": "vol-20",
+      "orderLabel": {
+        "simp": "第20卷",
+        "trad": "第20卷"
+      },
+      "title": {
+        "simp": "计押番金鳗产祸",
+        "trad": "計押番金鰻產禍"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 21,
+      "code": "vol-21",
+      "orderLabel": {
+        "simp": "第21卷",
+        "trad": "第21卷"
+      },
+      "title": {
+        "simp": "赵太祖千里送京娘",
+        "trad": "趙太祖千里送京娘"
+      },
+      "category": "history",
+      "categoryLabel": {
+        "simp": "史事风云",
+        "trad": "史事風雲"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 22,
+      "code": "vol-22",
+      "orderLabel": {
+        "simp": "第22卷",
+        "trad": "第22卷"
+      },
+      "title": {
+        "simp": "宋小官团圆破毡笠",
+        "trad": "宋小官團圓破氈笠"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 23,
+      "code": "vol-23",
+      "orderLabel": {
+        "simp": "第23卷",
+        "trad": "第23卷"
+      },
+      "title": {
+        "simp": "乐小舍弃生觅偶",
+        "trad": "樂小舍棄生覓偶"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 24,
+      "code": "vol-24",
+      "orderLabel": {
+        "simp": "第24卷",
+        "trad": "第24卷"
+      },
+      "title": {
+        "simp": "玉堂春落难逢夫",
+        "trad": "玉堂春落難逢夫"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 25,
+      "code": "vol-25",
+      "orderLabel": {
+        "simp": "第25卷",
+        "trad": "第25卷"
+      },
+      "title": {
+        "simp": "桂员外途穷忏悔",
+        "trad": "桂員外途窮懺悔"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 26,
+      "code": "vol-26",
+      "orderLabel": {
+        "simp": "第26卷",
+        "trad": "第26卷"
+      },
+      "title": {
+        "simp": "唐解元一笑姻缘",
+        "trad": "唐解元一笑姻緣"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 27,
+      "code": "vol-27",
+      "orderLabel": {
+        "simp": "第27卷",
+        "trad": "第27卷"
+      },
+      "title": {
+        "simp": "假神仙大闹华光庙",
+        "trad": "假神仙大鬧華光廟"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 28,
+      "code": "vol-28",
+      "orderLabel": {
+        "simp": "第28卷",
+        "trad": "第28卷"
+      },
+      "title": {
+        "simp": "白娘子永镇雷峰塔",
+        "trad": "白娘子永鎮雷峰塔"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "ready",
+      "audioReady": false,
+      "recommendedAmbience": "rain",
+      "estimatedMinutes": 68,
+      "charCount": 18245,
+      "segmentCount": 74,
+      "summary": {
+        "simp": "南宋杭州生药铺主管许宣清明祭祖游西湖，雨中借伞结识白娘子与青青，几经波折成亲于苏州、镇江。白娘子深情相待，却因妖身屡遭道士与金山寺法海干预，终被钵盂收伏永镇雷峰塔下。",
+        "trad": "南宋杭州生藥鋪主管許宣清明祭祖遊西湖，雨中借傘結識白娘子與青青，幾經波折成親於蘇州、鎮江。白娘子深情相待，卻因妖身屢遭道士與金山寺法海干預，終被缽盂收伏永鎮雷峰塔下。"
+      },
+      "leadCharacters": [
+        {
+          "simp": "白娘子",
+          "trad": "白娘子"
+        },
+        {
+          "simp": "许宣",
+          "trad": "許宣"
+        },
+        {
+          "simp": "青青",
+          "trad": "青青"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "code": "vol-29",
+      "orderLabel": {
+        "simp": "第29卷",
+        "trad": "第29卷"
+      },
+      "title": {
+        "simp": "宿香亭张浩遇莺莺",
+        "trad": "宿香亭張浩遇鶯鶯"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 30,
+      "code": "vol-30",
+      "orderLabel": {
+        "simp": "第30卷",
+        "trad": "第30卷"
+      },
+      "title": {
+        "simp": "金明池吴清逢爱爱",
+        "trad": "金明池吳清逢愛愛"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 31,
+      "code": "vol-31",
+      "orderLabel": {
+        "simp": "第31卷",
+        "trad": "第31卷"
+      },
+      "title": {
+        "simp": "赵春儿重旺曹家庄",
+        "trad": "趙春兒重旺曹家莊"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 32,
+      "code": "vol-32",
+      "orderLabel": {
+        "simp": "第32卷",
+        "trad": "第32卷"
+      },
+      "title": {
+        "simp": "杜十娘怒沉百宝箱",
+        "trad": "杜十娘怒沉百寶箱"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "ready",
+      "audioReady": false,
+      "recommendedAmbience": "ocean",
+      "estimatedMinutes": 38,
+      "charCount": 10027,
+      "segmentCount": 45,
+      "summary": {
+        "simp": "京师名妓杜十娘久厌风尘，择托终身于太学生李甲，携多年积蓄相随南归。不料李甲于瓜洲渡口为千两银子动摇，将十娘转卖盐商孙富。十娘绝望之下当众开启百宝箱，尽掷稀世珍宝于江心，随后抱匣投江而亡，堪称晚明拟话本艺术巅峰。",
+        "trad": "京師名妓杜十娘久厭風塵，擇託終身於太學生李甲，攜多年積蓄相隨南歸。不料李甲於瓜洲渡口為千兩銀子動搖，將十娘轉賣鹽商孫富。十娘絕望之下當眾開啟百寶箱，盡擲稀世珍寶於江心，隨後抱匣投江而亡，堪稱晚明擬話本藝術巔峰。"
+      },
+      "leadCharacters": [
+        {
+          "simp": "杜十娘",
+          "trad": "杜十娘"
+        },
+        {
+          "simp": "李甲",
+          "trad": "李甲"
+        },
+        {
+          "simp": "孙富",
+          "trad": "孫富"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "code": "vol-33",
+      "orderLabel": {
+        "simp": "第33卷",
+        "trad": "第33卷"
+      },
+      "title": {
+        "simp": "乔彦杰一妾破家",
+        "trad": "喬彥杰一妾破家"
+      },
+      "category": "ethics",
+      "categoryLabel": {
+        "simp": "劝世人情",
+        "trad": "勸世人情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 34,
+      "code": "vol-34",
+      "orderLabel": {
+        "simp": "第34卷",
+        "trad": "第34卷"
+      },
+      "title": {
+        "simp": "王娇鸾百年长恨",
+        "trad": "王嬌鸞百年長恨"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 35,
+      "code": "vol-35",
+      "orderLabel": {
+        "simp": "第35卷",
+        "trad": "第35卷"
+      },
+      "title": {
+        "simp": "况太守断死孩儿",
+        "trad": "況太守斷死孩兒"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 36,
+      "code": "vol-36",
+      "orderLabel": {
+        "simp": "第36卷",
+        "trad": "第36卷"
+      },
+      "title": {
+        "simp": "皂角林大王假形",
+        "trad": "皂角林大王假形"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 37,
+      "code": "vol-37",
+      "orderLabel": {
+        "simp": "第37卷",
+        "trad": "第37卷"
+      },
+      "title": {
+        "simp": "万秀娘仇报山亭儿",
+        "trad": "萬秀娘仇報山亭兒"
+      },
+      "category": "court",
+      "categoryLabel": {
+        "simp": "吏治公案",
+        "trad": "吏治公案"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 38,
+      "code": "vol-38",
+      "orderLabel": {
+        "simp": "第38卷",
+        "trad": "第38卷"
+      },
+      "title": {
+        "simp": "蒋淑真刎颈鸳鸯会",
+        "trad": "蔣淑真刎頸鴛鴦會"
+      },
+      "category": "romance",
+      "categoryLabel": {
+        "simp": "世态奇情",
+        "trad": "世態奇情"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 39,
+      "code": "vol-39",
+      "orderLabel": {
+        "simp": "第39卷",
+        "trad": "第39卷"
+      },
+      "title": {
+        "simp": "福禄寿三星度世",
+        "trad": "福祿壽三星度世"
+      },
+      "category": "daoist",
+      "categoryLabel": {
+        "simp": "释道度世",
+        "trad": "釋道度世"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    },
+    {
+      "id": 40,
+      "code": "vol-40",
+      "orderLabel": {
+        "simp": "第40卷",
+        "trad": "第40卷"
+      },
+      "title": {
+        "simp": "旌阳宫铁树镇妖",
+        "trad": "旌陽宮鐵樹鎮妖"
+      },
+      "category": "supernatural",
+      "categoryLabel": {
+        "simp": "奇幻志怪",
+        "trad": "奇幻志怪"
+      },
+      "status": "planned",
+      "audioReady": false,
+      "recommendedAmbience": "off",
+      "estimatedMinutes": null,
+      "charCount": null,
+      "segmentCount": null,
+      "summary": null,
+      "leadCharacters": []
+    }
+  ]
+}

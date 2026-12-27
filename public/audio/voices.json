@@ -1,0 +1,41 @@
+{
+  "version": "1",
+  "defaultVoiceId": "yunyang",
+  "voices": [
+    {
+      "id": "yunyang",
+      "label": {
+        "simp": "云扬 · 说书男声",
+        "trad": "雲揚 · 說書男聲"
+      },
+      "tag": {
+        "simp": "评书",
+        "trad": "評書"
+      },
+      "desc": {
+        "simp": "沉稳醇厚，适合灯下听话",
+        "trad": "沉穩醇厚，適合燈下聽話"
+      },
+      "provider": "edge-tts",
+      "voiceCode": "zh-CN-YunyangNeural"
+    },
+    {
+      "id": "xiaoxiao",
+      "label": {
+        "simp": "晓晓 · 温润女声",
+        "trad": "曉曉 · 溫潤女聲"
+      },
+      "tag": {
+        "simp": "助眠",
+        "trad": "助眠"
+      },
+      "desc": {
+        "simp": "柔和舒缓，适合睡前伴听",
+        "trad": "柔和舒緩，適合睡前伴聽"
+      },
+      "provider": "edge-tts",
+      "voiceCode": "zh-CN-XiaoxiaoNeural"
+    }
+  ],
+  "chapters": {}
+}

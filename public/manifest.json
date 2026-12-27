@@ -1,0 +1,12 @@
+{
+  "name": "警世通言·灯下听话",
+  "short_name": "警世通言",
+  "description": "明代冯梦龙《警世通言》分卷话本阅读、助眠听书与人物书摘",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14100d",
+  "theme_color": "#8a3324",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

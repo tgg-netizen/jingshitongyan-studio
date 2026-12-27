@@ -1,0 +1,30 @@
+{
+  "name": "jingshitongyan-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "data:gen": "node scripts/build-novel-data.mjs && node scripts/verify-novel.mjs",
+    "verify": "node scripts/verify-novel.mjs",
+    "typecheck": "tsc -b --noEmit",
+    "build": "node scripts/verify-novel.mjs && tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "opencc-js": "^1.4.2",
+    "oxlint": "^1.98.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}
