@@ -5,9 +5,11 @@ const cuesCache = new Map<string, ChapterCues>();
 let catalogPromise: Promise<CatalogData> | null = null;
 let voicesPromise: Promise<VoicesManifest | null> | null = null;
 
+const BASE = import.meta.env.BASE_URL;
+
 export async function loadCatalog(): Promise<CatalogData> {
   if (!catalogPromise) {
-    catalogPromise = fetch('/data/catalog.json?v=1').then((res) => {
+    catalogPromise = fetch(`${BASE}data/catalog.json?v=1`).then((res) => {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return res.json() as Promise<CatalogData>;
     });
@@ -18,7 +20,7 @@ export async function loadCatalog(): Promise<CatalogData> {
 export async function loadChapter(volCode: string): Promise<ChapterData> {
   const cached = chapterCache.get(volCode);
   if (cached) return cached;
-  const res = await fetch(`/data/chapters/${volCode}.json?v=1`);
+  const res = await fetch(`${BASE}data/chapters/${volCode}.json?v=1`);
   if (!res.ok) throw new Error(`Failed to load ${volCode} (HTTP ${res.status})`);
   const data = (await res.json()) as ChapterData;
   chapterCache.set(volCode, data);
@@ -27,7 +29,7 @@ export async function loadChapter(volCode: string): Promise<ChapterData> {
 
 export async function loadVoicesManifest(): Promise<VoicesManifest | null> {
   if (!voicesPromise) {
-    voicesPromise = fetch('/audio/voices.json?v=1')
+    voicesPromise = fetch(`${BASE}audio/voices.json?v=1`)
       .then((res) => (res.ok ? (res.json() as Promise<VoicesManifest>) : null))
       .catch(() => null);
   }
@@ -35,13 +37,14 @@ export async function loadVoicesManifest(): Promise<VoicesManifest | null> {
 }
 
 export async function loadChapterCues(cuesUrl: string): Promise<ChapterCues | null> {
-  const cached = cuesCache.get(cuesUrl);
+  const resolved = cuesUrl.startsWith('/') ? `${BASE}${cuesUrl.slice(1)}` : cuesUrl;
+  const cached = cuesCache.get(resolved);
   if (cached) return cached;
   try {
-    const res = await fetch(cuesUrl);
+    const res = await fetch(resolved);
     if (!res.ok) return null;
     const data = (await res.json()) as ChapterCues;
-    cuesCache.set(cuesUrl, data);
+    cuesCache.set(resolved, data);
     return data;
   } catch {
     return null;

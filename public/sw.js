@@ -1,12 +1,12 @@
 const CACHE = 'jst-lantern-v1';
 const SHELL = [
-  '/',
-  '/index.html',
-  '/favicon.svg',
-  '/manifest.json',
-  '/og-cover.jpg',
-  '/data/catalog.json?v=1',
-  '/audio/voices.json?v=1',
+  './',
+  './index.html',
+  './favicon.svg',
+  './manifest.json',
+  './og-cover.jpg',
+  './data/catalog.json?v=1',
+  './audio/voices.json?v=1',
 ];
 
 self.addEventListener('install', (event) => {

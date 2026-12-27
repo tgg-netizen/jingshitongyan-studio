@@ -382,7 +382,7 @@ export default function App() {
       {activePack && (
         <audio
           ref={audioRef}
-          src={activePack.audioUrl}
+          src={activePack.audioUrl.startsWith('/') ? `${import.meta.env.BASE_URL}${activePack.audioUrl.slice(1)}` : activePack.audioUrl}
           preload="metadata"
           onLoadedMetadata={() => {
             const savedMs = stateRef.current.lastAudioTimeMsByVol[stateRef.current.lastVolId];

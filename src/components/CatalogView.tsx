@@ -94,7 +94,7 @@ export default function CatalogView({ catalog, script, lastVolId, lastSegId, onO
   return (
     <div>
       <section className="hero">
-        <img src="/og-cover.jpg" alt="" className="hero-bg" />
+        <img src={`${import.meta.env.BASE_URL}og-cover.jpg`} alt="" className="hero-bg" />
         <div className="hero-overlay">
           <div style={{ display: 'flex', gap: 6, marginBottom: 8, flexWrap: 'wrap' }}>
             <span className="badge badge-seal">{isTrad ? '明天啟四年 · 馮夢龍輯' : '明天启四年 · 冯梦龙辑'}</span>
