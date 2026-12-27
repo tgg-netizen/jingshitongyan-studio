@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  AlignJustify,
   BookOpen,
   ChevronLeft,
   ChevronRight,
@@ -11,6 +12,7 @@ import {
   NotebookPen,
   Pause,
   Play,
+  Square,
   Sun,
   Timer,
   Users,
@@ -27,7 +29,8 @@ import type {
   SleepTimerState,
   VoicesManifest,
 } from './types';
-import { loadState, saveState } from './lib/storage';
+import { isFirstVisit, loadState, saveState } from './lib/storage';
+import { createDualSleepTimer } from './lib/sleepTimer';
 import { loadCatalog, loadChapter, loadChapterCues, loadVoicesManifest } from './lib/loader';
 import { AMBIENCE_PRESETS, ambienceEngine } from './lib/ambience';
 import CatalogView from './components/CatalogView';
@@ -53,19 +56,26 @@ function formatMs(ms: number): string {
 }
 
 export default function App() {
+  const [firstVisitFlag] = useState<boolean>(() => isFirstVisit());
   const [state, setState] = useState<AppState>(() => loadState());
-  const [tab, setTab] = useState<NavTab>('catalog');
+  const [tab, setTab] = useState<NavTab>(() => (firstVisitFlag ? 'reader' : 'catalog'));
   const [catalog, setCatalog] = useState<CatalogData | null>(null);
   const [chapter, setChapter] = useState<ChapterData | null>(null);
   const [voicesManifest, setVoicesManifest] = useState<VoicesManifest | null>(null);
   const [chapterCues, setChapterCues] = useState<ChapterCues | null>(null);
 
   const [isPlaying, setIsPlaying] = useState(false);
-  const [focusOpen, setFocusOpen] = useState(false);
+  const [focusOpen, setFocusOpen] = useState<boolean>(() => firstVisitFlag);
   const [mixerOpen, setMixerOpen] = useState(false);
   const [timerOpen, setTimerOpen] = useState(false);
-  const [timer, setTimer] = useState<SleepTimerState>({ mode: 'off', endAt: null, label: '' });
-  const [remainingMs, setRemainingMs] = useState<number | null>(null);
+  const [timer, setTimer] = useState<SleepTimerState>(() =>
+    firstVisitFlag ? createDualSleepTimer(30, '23:30') : { mode: 'off', endAt: null, label: '' }
+  );
+  const [remainingMs, setRemainingMs] = useState<number | null>(() => {
+    if (!firstVisitFlag) return null;
+    const t0 = createDualSleepTimer(30, '23:30');
+    return t0.endAt ? t0.endAt - Date.now() : null;
+  });
   const [toast, setToast] = useState<string | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -161,9 +171,19 @@ export default function App() {
   useEffect(() => {
     if (state.ambienceId === 'off') {
       ambienceEngine.stop();
-    } else {
-      ambienceEngine.start(state.ambienceId, stateRef.current.ambienceVolume);
+      return;
     }
+    const wake = () => {
+      ambienceEngine.start(state.ambienceId, stateRef.current.ambienceVolume);
+      window.removeEventListener('pointerdown', wake);
+      window.removeEventListener('keydown', wake);
+    };
+    window.addEventListener('pointerdown', wake, { passive: true });
+    window.addEventListener('keydown', wake);
+    return () => {
+      window.removeEventListener('pointerdown', wake);
+      window.removeEventListener('keydown', wake);
+    };
   }, [state.ambienceId]);
 
   // Sync voice volume & playback rate
@@ -557,14 +577,29 @@ export default function App() {
       {focusOpen && chapter && (
         <div className="focus-overlay" role="dialog" aria-modal="true" aria-label={isTrad ? '睡前專注閱讀' : '睡前专注阅读'}>
           <div className="focus-head">
-            <span className="serif" style={{ fontWeight: 700, fontSize: '0.96rem' }}>
+            <span className="serif" style={{ fontWeight: 700, fontSize: '0.96rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
               {chapter.orderLabel[state.script]} · {chapter.title[state.script]}
             </span>
-            <div style={{ display: 'flex', gap: 6 }}>
+            <div style={{ display: 'flex', gap: 6, flexShrink: 0 }}>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => updateState((p) => ({ ...p, focusLayout: (p.focusLayout || 'scroll') === 'scroll' ? 'single' : 'scroll' }))}
+              >
+                {(state.focusLayout || 'scroll') === 'scroll' ? <Square size={12} /> : <AlignJustify size={12} />}
+                {(state.focusLayout || 'scroll') === 'scroll' ? (isTrad ? '單段' : '单段') : (isTrad ? '卷軸' : '卷轴')}
+              </button>
               <button type="button" className="btn btn-sm" onClick={() => setMixerOpen(true)}>
                 <CloudRain size={13} /> {activeAmbLabel || (isTrad ? '音景' : '音景')}
               </button>
-              <button type="button" className="btn btn-sm" onClick={() => setFocusOpen(false)}>
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => {
+                  setFocusOpen(false);
+                  updateState((p) => ({ ...p, autoFocusOnFirstVisit: false }));
+                }}
+              >
                 <Minimize2 size={13} /> {isTrad ? '退出' : '退出'}
               </button>
             </div>
@@ -572,19 +607,36 @@ export default function App() {
 
           <div className="focus-scroll" ref={focusScrollRef}>
             <div className="focus-inner">
-              {chapter.segments.map((seg) => {
+              {((state.focusLayout || 'scroll') === 'single' ? (currentSeg ? [currentSeg] : []) : chapter.segments).map((seg) => {
                 const isPoem = seg.type === 'opening-poem' || seg.type === 'closing-poem' || seg.type === 'poem';
+                const isAct = seg.id === activeSegId;
+                const matchedGlosses = isAct && state.focusShowTrans
+                  ? chapter.glosses.filter((g) => seg.simp.includes(g.term) || seg.trad.includes(g.term))
+                  : [];
+                const showHint = isAct && state.focusShowTrans;
                 return (
                   <div
                     key={seg.id}
                     id={`focus-seg-${seg.id}`}
-                    className={`seg-block ${seg.id === activeSegId ? 'active' : ''}`}
-                    style={{ opacity: seg.id === activeSegId ? 1 : 0.62, cursor: 'pointer' }}
+                    className={`seg-block ${isAct ? 'active' : ''}`}
+                    style={{ opacity: isAct ? 1 : 0.62, cursor: 'pointer' }}
                     onClick={() => handleSelectSegment(seg, isPlaying)}
                   >
                     <p className={isPoem ? 'seg-poem' : 'seg-prose'} style={{ fontSize: `calc(${FONT_SIZE_CSS[state.fontSize]} * 1.12)` }}>
                       {seg[state.script]}
                     </p>
+                    {showHint && (matchedGlosses.length > 0 || seg.id === 1) && (
+                      <div style={{ marginTop: 10, padding: '8px 12px', borderRadius: 8, background: 'var(--gold-soft)', fontSize: '0.8rem', lineHeight: 1.55, color: 'var(--ink-dim)' }}>
+                        {seg.id === 1 && <div><strong className="serif">{isTrad ? '提要：' : '提要：'}</strong>{chapter.summary[state.script]}</div>}
+                        {matchedGlosses.map((g) => (
+                          <div key={g.term} style={{ marginTop: seg.id === 1 ? 4 : 0 }}>
+                            <strong className="serif">{g.term}</strong>
+                            {g.pinyin ? <span className="faint" style={{ marginLeft: 6 }}>{g.pinyin}</span> : null}
+                            ：{g.meaning[state.script]}
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 );
               })}
@@ -595,11 +647,39 @@ export default function App() {
             <button type="button" className="btn btn-icon" onClick={() => handleStepSeg(-1)} aria-label="上一段">
               <ChevronLeft size={18} />
             </button>
-            <button type="button" className="play-fab" onClick={togglePlay} aria-label={isPlaying ? '暂停' : '播放'}>
+            <button
+              type="button"
+              className="play-fab"
+              onClick={() => {
+                if (state.ambienceId !== 'off') ambienceEngine.start(state.ambienceId, state.ambienceVolume);
+                togglePlay();
+              }}
+              aria-label={isPlaying ? '暂停' : '播放'}
+            >
               {isPlaying ? <Pause size={22} /> : <Play size={22} />}
             </button>
             <button type="button" className="btn btn-icon" onClick={() => handleStepSeg(1)} aria-label="下一段">
               <ChevronRight size={18} />
+            </button>
+            <select
+              className="btn btn-sm"
+              style={{ padding: '5px 8px' }}
+              value={state.speechRate}
+              onChange={(e) => updateState((p) => ({ ...p, speechRate: Number(e.target.value) }))}
+              aria-label="倍速"
+            >
+              <option value={0.75}>0.75x</option>
+              <option value={0.9}>0.9x</option>
+              <option value={1.0}>1.0x</option>
+              <option value={1.15}>1.15x</option>
+              <option value={1.3}>1.3x</option>
+            </select>
+            <button
+              type="button"
+              className={`btn btn-sm ${state.focusShowTrans ? 'btn-primary' : ''}`}
+              onClick={() => updateState((p) => ({ ...p, focusShowTrans: !p.focusShowTrans }))}
+            >
+              {isTrad ? '譯' : '译'}
             </button>
             <button type="button" className="btn btn-sm" onClick={() => setTimerOpen(true)}>
               <Timer size={14} /> {remainingText || (isTrad ? '定時' : '定时')}
@@ -625,7 +705,10 @@ export default function App() {
           showToast(isTrad ? `已切換音色：${voiceId}` : `已切换音色：${voiceId}`);
         }}
         onVoiceVolumeChange={(voiceVolume) => updateState((p) => ({ ...p, voiceVolume }))}
-        onSelectAmbience={(ambienceId: AmbienceId) => updateState((p) => ({ ...p, ambienceId }))}
+        onSelectAmbience={(ambienceId: AmbienceId) => {
+          updateState((p) => ({ ...p, ambienceId }));
+          ambienceEngine.start(ambienceId, state.ambienceVolume);
+        }}
         onAmbienceVolumeChange={(ambienceVolume) => updateState((p) => ({ ...p, ambienceVolume }))}
         onSaveByok={(byokTts) => updateState((p) => ({ ...p, byokTts }))}
         onClearIssues={() => updateState((p) => ({ ...p, pronunciationIssues: [] }))}
@@ -658,6 +741,16 @@ export default function App() {
             isTrad
               ? `已設定 ${nextDay ? '明日 ' : ''}${hhmm} 漸隱停止`
               : `已设定 ${nextDay ? '明日 ' : ''}${hhmm} 渐隐停止`
+          );
+        }}
+        onSetDual={(min, hhmm) => {
+          const next = createDualSleepTimer(min, hhmm);
+          setRemainingMs((next.endAt || Date.now()) - Date.now());
+          setTimer(next);
+          showToast(
+            isTrad
+              ? `已設定雙保險：${min} 分鐘 / ${next.isTomorrow ? '明日 ' : ''}${next.clockTime} 先到停止`
+              : `已设定双保险：${min} 分钟 / ${next.isTomorrow ? '明日 ' : ''}${next.clockTime} 先到停止`
           );
         }}
         onCancel={() => {

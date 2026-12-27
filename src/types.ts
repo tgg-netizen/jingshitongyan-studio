@@ -158,10 +158,16 @@ export interface ByokTtsConfig {
   apiKey: string;
 }
 
+export type FocusLayout = 'scroll' | 'single';
+
 export interface SleepTimerState {
-  mode: 'off' | 'minutes' | 'time';
+  mode: 'off' | 'minutes' | 'time' | 'dual';
   endAt: number | null;
   label: string;
+  countdownMinutes?: number;
+  clockTime?: string;
+  winner?: 'countdown' | 'clock';
+  isTomorrow?: boolean;
 }
 
 export interface AppState {
@@ -169,6 +175,9 @@ export interface AppState {
   theme: ThemeMode;
   script: ScriptMode;
   fontSize: FontSize;
+  focusLayout?: FocusLayout;
+  focusShowTrans?: boolean;
+  autoFocusOnFirstVisit?: boolean;
   lastVolId: number;
   lastSegByVol: Record<number, number>;
   lastAudioTimeMsByVol: Record<number, number>;

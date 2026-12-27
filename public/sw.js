@@ -1,4 +1,4 @@
-const CACHE = 'jst-lantern-v1';
+const CACHE = 'jst-lantern-v2';
 const SHELL = [
   './',
   './index.html',

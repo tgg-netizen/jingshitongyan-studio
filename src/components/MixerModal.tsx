@@ -95,12 +95,12 @@ export default function MixerModal({
         <div className="mixer-sliders-box">
           <div className="mixer-slider-row">
             <span>{isTrad ? '朗誦音量' : '朗诵音量'}</span>
-            <input type="range" min={0} max={1} step={0.02} value={voiceVolume} onChange={(e) => onVoiceVolumeChange(Number(e.target.value))} />
+            <input type="range" min={0} max={1} step={0.01} value={voiceVolume} onChange={(e) => onVoiceVolumeChange(Number(e.target.value))} />
             <span className="muted" style={{ textAlign: 'right' }}>{Math.round(voiceVolume * 100)}%</span>
           </div>
           <div className="mixer-slider-row" style={{ marginBottom: 0 }}>
             <span>{isTrad ? '背景音量' : '背景音量'}</span>
-            <input type="range" min={0} max={1} step={0.02} value={ambienceVolume} onChange={(e) => onAmbienceVolumeChange(Number(e.target.value))} />
+            <input type="range" min={0} max={1} step={0.01} value={ambienceVolume} onChange={(e) => onAmbienceVolumeChange(Number(e.target.value))} />
             <span className="muted" style={{ textAlign: 'right' }}>{Math.round(ambienceVolume * 100)}%</span>
           </div>
         </div>
